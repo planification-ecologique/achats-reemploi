@@ -52,6 +52,7 @@ jobs:
           mkdir -p public
           cp widget_carto.html public/widget_carto.html
           cp acteurs_reemploi_poc.csv public/acteurs_reemploi_poc.csv
+          cp robots.txt public/robots.txt
           cp widget_carto.html public/index.html
           touch public/.nojekyll
 

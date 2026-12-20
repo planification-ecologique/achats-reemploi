@@ -9,6 +9,7 @@ Ce dépôt contient les livrables du POC :
 | `acteurs_reemploi_poc.csv` | Jeu de données (39 structures réelles SPARE, France) prêt à importer dans Grist |
 | `widget_carto.html` | Widget carte custom Grist (Leaflet) avec filtres, liste et fiche structure |
 | `referencement_template.csv` | Gabarit de la table `Referencement` (formulaire « Se référencer ») |
+| `robots.txt` | `Disallow: /` pour les robots, servi à la racine Pages |
 
 ## Contenu du jeu de données (39 structures)
 
@@ -102,6 +103,8 @@ La preview sert le widget + le CSV, donc elle affiche les données du POC sans d
 > **À activer une seule fois** : *Settings → Pages → Build and deployment → Source = « Deploy from a branch » → branche `gh-pages` / dossier `/ (root)`*. Le dépôt doit aussi autoriser le token en écriture : *Settings → Actions → General → Workflow permissions = « Read and write permissions »*.
 >
 > Tant que Pages sert `main` (Jekyll), la racine `https://planification-ecologique.github.io/achats-reemploi/` affiche ce README, pas la carte. La carte reste joignable à `…/widget_carto.html`.
+>
+> Les pages publiques portent `noindex, nofollow` : meta robots dans `widget_carto.html` (donc aussi dans `index.html` publié par les workflows) et, tant que Jekyll sert `main`, dans `_includes/head-custom.html`. `robots.txt` à la racine demande `Disallow: /`.
 
 ## Fonctionnalités du widget (couverture PRD §7)
 
